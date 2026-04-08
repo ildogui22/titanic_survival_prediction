@@ -1,0 +1,19 @@
+# Virtual environment
+titanic_venv/
+
+# Data files (keep out of version control)
+titanic.zip
+
+# CatBoost training artifacts
+catboost_info/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
